@@ -1,0 +1,14 @@
+.card-img-top{
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.code-preview{
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 12px;
+    overflow: hidden;
+    font-size: 11px;
+    color: #d6c7f2;
+    background-color: #1e1e2e;
+}
