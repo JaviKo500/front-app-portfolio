@@ -37,9 +37,9 @@ export class ContentService {
   ];
 
   // Qué obtienes
-  // TODO: reemplazar estas tres frases y el texto por los tuyos.
-  public readonly benefitLines = ['Lorem ipsum dolor', 'Sit amet consectetur', 'Adipiscing elit'];
-  public readonly benefitText = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.';
+  // TODO: revisar estos textos (borrador). La última frase sale en gris.
+  public readonly benefitLines = ['Apps móviles y web', 'Backend y despliegue', 'Código con pruebas'];
+  public readonly benefitText = 'Desarrollo la aplicación completa, del backend al despliegue. Elijo las tecnologías según el proyecto y el problema a resolver; suelo trabajar con Flutter, Vue, Node.js y PostgreSQL.';
   // TODO: revisar las cifras. Salen de tu contenido actual (experiencia, librerías y plataformas).
   public readonly stats: Stat [] = [
     { value: 4, prefix: '+', label: 'Años de experiencia' },
@@ -48,16 +48,17 @@ export class ContentService {
   ];
 
   // Cómo trabajo
-  // TODO: reemplazar los pasos y sus descripciones por tu forma de trabajar.
+  // TODO: revisar estos pasos (borrador) para que reflejen tu forma de trabajar.
   public readonly steps: Step [] = [
-    { title: 'Entender', description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.' },
-    { title: 'Planificar', description: 'Sed do eiusmod tempor incididunt ut labore et dolore.' },
-    { title: 'Construir', description: 'Ut enim ad minim veniam, quis nostrud exercitation.' },
-    { title: 'Entregar', description: 'Duis aute irure dolor in reprehenderit in voluptate.' }
+    { title: 'Entender', description: 'Reviso contigo qué necesitas y qué problema resuelve la aplicación antes de escribir código.' },
+    { title: 'Planificar', description: 'Defino el alcance, las tecnologías y las entregas para que sepas qué esperar.' },
+    { title: 'Construir', description: 'Desarrollo por partes y te muestro avances que puedes probar.' },
+    { title: 'Entregar', description: 'Despliego la aplicación y te dejo el código listo para mantenerlo.' },
+    { title: 'Acompañar', description: 'Doy garantía y seguimiento de lo entregado durante un tiempo acordado.' }
   ];
 
   // Casos de estudio
-  // TODO: reemplazar por casos reales (título y resumen).
+  // TODO: la sección está oculta. Reemplazar por casos reales (título y resumen) antes de mostrarla.
   public readonly caseStudies: CaseStudy [] = [
     { title: 'Lorem ipsum dolor sit amet', summary: 'Consectetur adipiscing elit, sed do eiusmod tempor incididunt.' },
     { title: 'Ut enim ad minim veniam', summary: 'Quis nostrud exercitation ullamco laboris nisi ut aliquip.' },
