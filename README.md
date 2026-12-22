@@ -36,8 +36,8 @@ agrégala también en ese script.
 
 ## Estructura
 
-- `src/app/portfolio/pages`: páginas (inicio, habilidades, proyectos, contacto)
+- `src/app/portfolio/pages`: páginas (inicio, habilidades, experiencia, proyectos, contacto)
 - `src/app/components`: componentes reutilizables
 - `src/app/shared`: barra de navegación y pie de página
-- `src/app/services`: datos de habilidades, redes y tema claro/oscuro
-- `public/assets`: imágenes, iconos y hojas de estilo de los temas
+- `src/app/services`: datos de habilidades, experiencia, proyectos, redes y tema claro/oscuro
+- `public/assets`: imágenes, iconos, CV y hojas de estilo de los temas
