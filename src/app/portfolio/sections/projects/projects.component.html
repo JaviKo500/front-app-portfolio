@@ -6,7 +6,7 @@
         </p>
 
         <div class="mt-10 grid items-start gap-10 lg:grid-cols-2">
-            <!-- Vista previa (solo escritorio): ilustración o captura del proyecto activo -->
+            <!-- Vista previa (solo escritorio): ilustración, o la captura a color del proyecto bajo el cursor -->
             <div class="relative hidden aspect-[4/3] lg:sticky lg:top-24 lg:block" aria-hidden="true">
                 <app-illustration name="programming"
                     class="size-full transition-opacity duration-(--duration-base)"
@@ -17,7 +17,7 @@
                         [class]="activeProject() === project ? 'opacity-100 scale-100' : 'opacity-0 scale-95'">
                         @if (project.image) {
                             <img [src]="'assets/img/' + project.image" alt="" loading="lazy"
-                                class="max-h-full rounded-xl shadow-[0_18px_40px_-18px_rgb(0_0_0/0.45)] grayscale">
+                                class="max-h-full rounded-xl shadow-[0_18px_40px_-18px_rgb(0_0_0/0.45)]">
                         } @else {
                             <pre class="w-full overflow-x-auto rounded-xl bg-ink p-6 text-sm text-paper"><code>{{ project.code }}</code></pre>
                         }
@@ -28,11 +28,11 @@
             <!-- Lista de proyectos -->
             <ul>
                 @for (project of projects; track project.title; let i = $index) {
-                    <li appReveal [revealDelay]="i * 100" class="border-b border-line py-5 first:border-t"
+                    <li appReveal [revealDelay]="i * 100" class="group/project border-b border-line py-5 first:border-t"
                         (mouseenter)="activeProject.set(project)" (focusin)="activeProject.set(project)">
                         @if (project.image) {
                             <img [src]="'assets/img/' + project.image" [alt]="project.imageAlt" width="800" height="450"
-                                loading="lazy" class="mb-4 h-auto w-full rounded-xl grayscale lg:hidden">
+                                loading="lazy" class="mb-4 h-auto w-full rounded-xl grayscale transition duration-(--duration-base) group-hover/project:grayscale-0 group-focus-within/project:grayscale-0 lg:hidden">
                         }
                         <h3 class="text-xl font-bold">{{ project.title }}</h3>
                         <p class="mt-0.5 text-sm font-medium text-muted">{{ project.technologies.join(' · ') }}</p>
