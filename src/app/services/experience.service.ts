@@ -42,10 +42,18 @@ export class ExperienceService {
     }
   ];
 
+  private _languages: string [] = [
+    'Español: nativo',
+    'Inglés: intermedio alto'
+  ];
+
   get experiences(){
     return [...this._experiences];
   }
   get education(){
     return [...this._education];
+  }
+  get languages(){
+    return [...this._languages];
   }
 }
