@@ -1,10 +1,8 @@
 import { Component, OnInit } from '@angular/core';
-import { NgClass, NgFor } from '@angular/common';
 import { SocialMediaService } from '../../services/social-media.service';
 import { SocialMedia } from '../../interfaces/socialMedia.interface';
 
 @Component({
-  imports: [NgClass, NgFor],
   selector: 'app-social-media',
   templateUrl: './social-media.component.html',
   styleUrls: ['./social-media.component.css']

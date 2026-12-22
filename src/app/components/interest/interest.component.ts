@@ -1,10 +1,8 @@
 import { Component, OnInit } from '@angular/core';
-import { NgClass, NgFor } from '@angular/common';
 import { SkillService } from '../../services/skill.service';
 import { Interest } from '../../interfaces/interest_aptitud.interface';
 
 @Component({
-  imports: [NgClass, NgFor],
   selector: 'app-interest',
   templateUrl: './interest.component.html',
   styleUrls: ['./interest.component.css']
