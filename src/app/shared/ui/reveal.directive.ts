@@ -4,7 +4,7 @@ import { Directive, ElementRef, OnDestroy, OnInit, inject, input } from '@angula
  * Hace aparecer un elemento cuando entra en pantalla.
  *
  *   <div appReveal>...</div>                    sube y aparece
- *   <h2 appReveal="title">...</h2>              entrada de titular
+ *   <h2 appReveal="title">...</h2>              entrada de titular (sube un poco más)
  *   <li appReveal [revealDelay]="120">...</li>  con retraso en milisegundos
  *
  * La animación está en src/styles.css ([data-reveal]).
