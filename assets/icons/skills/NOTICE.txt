@@ -1,0 +1,6 @@
+Iconos de esta carpeta
+
+- La mayoría proviene de Skill Icons (https://github.com/tandpfun/skill-icons), licencia MIT. Ver LICENSE-skill-icons.txt.
+- directus, riverpod y tanstack-query usan el logo oficial de cada proyecto, tomado de su repositorio
+  (directus/directus, rrousselGit/riverpod, TanStack/query) y colocado sobre un fondo con el mismo formato.
+  Los logos y marcas pertenecen a sus respectivos dueños y se usan solo para identificar la tecnología.
