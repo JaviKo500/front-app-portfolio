@@ -4,7 +4,7 @@ import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const dist = join(import.meta.dirname, '..', 'dist', 'app-portfolio', 'browser');
-const routes = ['portfolio', 'portfolio/home', 'portfolio/skills', 'portfolio/projects', 'portfolio/contactme'];
+const routes = ['portfolio', 'portfolio/home', 'portfolio/skills', 'portfolio/experience', 'portfolio/projects', 'portfolio/contactme'];
 const index = join(dist, 'index.html');
 
 if (!existsSync(index)) {
