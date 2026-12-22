@@ -33,7 +33,8 @@ Sitio estático en GitHub Pages (`/front-app-portfolio/`). Se llega desde el CV,
 - El contacto abre el correo con `mailto:`; no hay envío de formularios en servidor.
 - Modo claro y oscuro.
 - Javier actualiza el contenido a mano: los datos van en arreglos de los servicios, no en el HTML.
-- Sin decidir: el contenido real de "Qué obtienes", "Cómo trabajo" y "Casos de estudio" (hoy es texto de relleno marcado con `TODO`).
+- "Qué obtienes" y "Cómo trabajo" tienen textos en borrador, pendientes de revisión de Javier.
+- "Casos de estudio" está oculta hasta tener casos reales que se puedan contar.
 
 ## Brand Commitments
 

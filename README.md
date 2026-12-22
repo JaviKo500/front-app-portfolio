@@ -38,8 +38,9 @@ a esas rutas para que los enlaces viejos respondan 200 en lugar de 404.
 
 Los textos y datos están en `src/app/services`; no hace falta tocar el HTML:
 
-- `content.service.ts`: navegación, hero, historia, "Qué obtienes", "Cómo trabajo" y "Casos de estudio"
-  (lo pendiente está marcado con `TODO`)
+- `content.service.ts`: navegación, hero, historia, "Qué obtienes" y "Cómo trabajo"
+  (lo pendiente está marcado con `TODO`). "Casos de estudio" está oculta hasta tener casos reales;
+  `portfolio.component.ts` explica cómo mostrarla.
 - `project.service.ts`, `experience.service.ts`, `skill.service.ts`, `social-media.service.ts`
 
 Colores, tipografía y animaciones: `src/styles.css` (variables de `:root` y `.dark`).
