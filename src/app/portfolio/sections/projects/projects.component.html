@@ -31,8 +31,8 @@
                     <li appReveal [revealDelay]="i * 100" class="group/project border-b border-line py-5 first:border-t"
                         (mouseenter)="activeProject.set(project)" (focusin)="activeProject.set(project)">
                         @if (project.image) {
-                            <img [src]="'assets/img/' + project.image" [alt]="project.imageAlt" width="800" height="450"
-                                loading="lazy" class="mb-4 h-auto w-full rounded-xl grayscale transition duration-(--duration-base) group-hover/project:grayscale-0 group-focus-within/project:grayscale-0 lg:hidden">
+                            <img appInFocus [src]="'assets/img/' + project.image" [alt]="project.imageAlt" width="800" height="450"
+                                loading="lazy" class="mb-4 h-auto w-full rounded-xl grayscale transition duration-(--duration-base) group-hover/project:grayscale-0 group-focus-within/project:grayscale-0 in-focus:grayscale-0 lg:hidden">
                         }
                         <h3 class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xl font-bold">
                             {{ project.title }}

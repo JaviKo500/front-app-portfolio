@@ -3,11 +3,12 @@ import { LucideArrowUpRight } from '@lucide/angular';
 import { Project } from '../../../interfaces/project.interface';
 import { ProjectService } from '../../../services/project.service';
 import { IllustrationComponent } from '../../../shared/ui/illustration.component';
+import { InFocusDirective } from '../../../shared/ui/in-focus.directive';
 import { RevealDirective } from '../../../shared/ui/reveal.directive';
 import { SectionTitleComponent } from '../../../shared/ui/section-title.component';
 
 @Component({
-  imports: [LucideArrowUpRight, IllustrationComponent, RevealDirective, SectionTitleComponent],
+  imports: [LucideArrowUpRight, IllustrationComponent, InFocusDirective, RevealDirective, SectionTitleComponent],
   selector: 'app-projects',
   templateUrl: './projects.component.html'
 })
