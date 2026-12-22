@@ -26,13 +26,13 @@ export class ContentService {
   ];
 
   // Hero
-  public readonly tagline = 'Desarrollador de aplicaciones móviles y web';
+  public readonly tagline = 'Desarrollador full stack, con foco en backend e integraciones';
   public readonly roles = ['Apps móviles', 'Apps web', 'Backend y APIs'];
 
   // Mi historia
-  public readonly storyLead = 'Soy desarrollador en Cuenca, Ecuador, con más de 4 años de experiencia.';
+  public readonly storyLead = 'Empecé a programar en la universidad, con Java. Hoy llevo más de 4 años como desarrollador en Cuenca, Ecuador.';
   public readonly story = [
-    'Construyo aplicaciones móviles con Flutter y aplicaciones web con Node.js, TypeScript, Vue y Directus sobre PostgreSQL. También manejo lo básico de servidores en AWS para desplegar lo que desarrollo.',
+    'Lo que más disfruto es el backend: diseñar APIs, modelar datos e integrar servicios externos para que distintos sistemas trabajen juntos. También construyo aplicaciones móviles con Flutter y aplicaciones web con Vue.',
     'Actualmente trabajo en La Motora y mantengo librerías de código abierto para validar cédula y RUC ecuatorianos.'
   ];
 
