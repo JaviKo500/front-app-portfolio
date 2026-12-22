@@ -7,14 +7,14 @@ import { SocialMedia } from '../interfaces/socialMedia.interface';
 export class SocialMediaService {
   private _socilaMedias: SocialMedia [] = [
     {
-      name: 'WhatsApp',
-      icon: 'fa-brands fa-whatsapp fa-2xl',
-      url: 'https://wa.me/593987535645?text=Hola%20Javier,%20trabajemos%20juntos'
+      name: 'Correo',
+      icon: 'fa-regular fa-envelope fa-2xl',
+      url: 'mailto:javikogutierrez64@gmail.com'
     },
     {
-      name: 'Gmail',
-      icon: 'fa-regular fa-envelope fa-2xl',
-      url: 'https://mail.google.com/mail/u/0/?fs=1&to=javikogutierrez64@gmail.com&tf=cm'
+      name: 'GitHub',
+      icon: 'fa-brands fa-github fa-2xl',
+      url: 'https://github.com/JaviKo500'
     },
     {
       name: 'LinkedIn',
