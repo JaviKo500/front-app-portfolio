@@ -9,6 +9,9 @@
 /* El modo oscuro se activa con la clase "dark" en <html> (ver SettingsService). */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* En móvil, el elemento está en la franja central de la pantalla (ver InFocusDirective). */
+@custom-variant in-focus (&:where(.in-focus, .in-focus *));
+
 /* ---------- Tipografía y animación ---------- */
 :root {
   --font: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
