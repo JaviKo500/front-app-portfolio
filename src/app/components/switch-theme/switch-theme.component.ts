@@ -1,7 +1,9 @@
 import { Component, OnInit } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 import { SettingsService } from '../../services/settings.service';
 
 @Component({
+  imports: [FormsModule],
   selector: 'app-switch-theme',
   templateUrl: './switch-theme.component.html',
   styleUrls: ['./switch-theme.component.css']

@@ -1,6 +1,10 @@
 import { Component, OnInit } from '@angular/core';
+import { SkillComponent } from '../../../components/skill/skill.component';
+import { AptitudesComponent } from '../../../components/aptitudes/aptitudes.component';
+import { InterestComponent } from '../../../components/interest/interest.component';
 
 @Component({
+  imports: [SkillComponent, AptitudesComponent, InterestComponent],
   selector: 'app-skills',
   templateUrl: './skills.component.html',
   styleUrls: ['./skills.component.css']

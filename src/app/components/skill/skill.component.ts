@@ -1,8 +1,10 @@
 import { Component, OnInit } from '@angular/core';
+import { NgFor, NgIf } from '@angular/common';
 import { SkillService } from '../../services/skill.service';
 import { Skill } from '../../interfaces/skills.interface';
 
 @Component({
+  imports: [NgFor, NgIf],
   selector: 'app-skill',
   templateUrl: './skill.component.html',
   styleUrls: ['./skill.component.css']
