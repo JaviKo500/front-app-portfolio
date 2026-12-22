@@ -30,7 +30,7 @@ export class ContentService {
   public readonly roles = ['Apps móviles', 'Apps web', 'Backend y APIs'];
 
   // Mi historia
-  public readonly storyLead = 'Empecé a programar en la universidad, con Java. Hoy llevo más de 4 años como desarrollador en Cuenca, Ecuador.';
+  public readonly storyLead = 'Empecé a programar en el instituto tecnológico, con Java. Hoy llevo más de 4 años como desarrollador en Cuenca, Ecuador.';
   public readonly story = [
     'Lo que más disfruto es el backend: diseñar APIs, modelar datos e integrar servicios externos para que distintos sistemas trabajen juntos. También construyo aplicaciones móviles con Flutter y aplicaciones web con Vue.',
     'Actualmente trabajo en La Motora y mantengo librerías de código abierto para validar cédula y RUC ecuatorianos.'

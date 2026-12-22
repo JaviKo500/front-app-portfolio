@@ -10,7 +10,7 @@ export class SkillService {
   private _skills: Skill [] = [
     {
       title: 'Desarrollo móvil',
-      subtitle: 'Desarrollo aplicaciones para Android y iOS con Flutter, usando Riverpod para el manejo de estado y Firebase para autenticación, datos y notificaciones.',
+      subtitle: 'Desarrollo aplicaciones para Android y iOS con Flutter, usando Riverpod para el manejo del estado y Firebase para autenticación, datos y notificaciones.',
       icons: ['flutter', 'dart']
     },
     {
@@ -42,7 +42,7 @@ export class SkillService {
     },
     {
       title: 'Control de versiones',
-      subtitle: 'Uso git para el control de versiones de mi código, además uso GitHub y GitLab para el alojamiento de código remoto.',
+      subtitle: 'Uso Git para el control de versiones, y GitHub y GitLab para alojar los repositorios.',
       icons: ['git', 'github', 'gitlab']
     },
     {
@@ -116,19 +116,19 @@ export class SkillService {
 
   private _aptitudes: Aptitudes [] = [
     {
-      name: 'Me apasiona el código'
+      name: 'Pasión por el código'
     },
     {
-      name: 'Rápido aprendizaje'
+      name: 'Aprendizaje rápido'
     },
     {
       name: 'Capacidad de adaptación'
     },
     {
-      name: 'Proactivo'
+      name: 'Proactividad'
     },
     {
-      name: 'Perseverante'
+      name: 'Perseverancia'
     },
     {
       name: 'Trabajo en equipo'

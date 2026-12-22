@@ -9,7 +9,7 @@ export class ProjectService {
   private _projects: Project [] = [
     {
       title: 'Tipo+',
-      description: 'App móvil para llevar los tipos de sangre y la cédula de tu familia y tenerlos a mano cuando te los piden. Los datos se guardan solo en el teléfono, sin cuentas ni servidor, y se copian a otro teléfono con códigos QR, sin internet.',
+      description: 'App móvil para guardar el tipo de sangre y la cédula de cada familiar y tenerlos a mano cuando te los piden. Los datos se guardan solo en el teléfono, sin cuentas ni servidor, y se copian a otro teléfono con códigos QR, sin internet.',
       image: 'tipo-plus.webp',
       imageAlt: 'Pantallas de la app Tipo+: nueva persona, ajustes y privacidad',
       technologies: ['Angular Native', 'Expo', 'SQLite', 'Tailwind CSS'],

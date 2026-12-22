@@ -34,7 +34,7 @@ export class ExperienceService {
   private _education: Education [] = [
     {
       title: 'Análisis de Sistemas',
-      place: 'Instituto Superior Tecnológico del Azuay · Cuenca, Ecuador'
+      place: 'Instituto Superior Universitario Tecnológico del Azuay · Cuenca, Ecuador'
     },
     {
       title: 'Formación continua',
