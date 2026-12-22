@@ -34,7 +34,12 @@
                             <img [src]="'assets/img/' + project.image" [alt]="project.imageAlt" width="800" height="450"
                                 loading="lazy" class="mb-4 h-auto w-full rounded-xl grayscale transition duration-(--duration-base) group-hover/project:grayscale-0 group-focus-within/project:grayscale-0 lg:hidden">
                         }
-                        <h3 class="text-xl font-bold">{{ project.title }}</h3>
+                        <h3 class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xl font-bold">
+                            {{ project.title }}
+                            @if (project.status) {
+                                <span class="rounded-full border border-line px-2.5 py-0.5 text-xs font-medium text-muted">{{ project.status }}</span>
+                            }
+                        </h3>
                         <p class="mt-0.5 text-sm font-medium text-muted">{{ project.technologies.join(' · ') }}</p>
                         <p class="mt-2 max-w-[60ch]">{{ project.description }}</p>
 

@@ -9,6 +9,7 @@ export interface Project {
     image?: string;
     imageAlt?: string;
     code?: string;
+    status?: string; // aviso corto junto al título, por ejemplo "Descontinuado"
     technologies: string [];
     links: ProjectLink [];
 }

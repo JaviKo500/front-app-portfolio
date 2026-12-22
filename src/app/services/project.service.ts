@@ -8,6 +8,16 @@ export class ProjectService {
 
   private _projects: Project [] = [
     {
+      title: 'Tipo+',
+      description: 'App móvil para llevar los tipos de sangre y la cédula de tu familia y tenerlos a mano cuando te los piden. Los datos se guardan solo en el teléfono, sin cuentas ni servidor, y se copian a otro teléfono con códigos QR, sin internet.',
+      image: 'tipo-plus.webp',
+      imageAlt: 'Pantallas de la app Tipo+: nueva persona, ajustes y privacidad',
+      technologies: ['Angular Native', 'Expo', 'SQLite', 'Tailwind CSS'],
+      links: [
+        { label: 'Código', url: 'https://github.com/JaviKo500/blood-app' }
+      ]
+    },
+    {
       title: 'ec_validations',
       description: 'Paquete de código abierto para Dart y Flutter que valida cédula, RUC y números de teléfono del Ecuador. Sin dependencias externas y con demo interactiva.',
       image: 'ec-validations.webp',
@@ -41,6 +51,7 @@ export class ProjectService {
     },
     {
       title: 'App Chat',
+      status: 'Descontinuado',
       description: 'Aplicación de chat en tiempo real con inicio de sesión, registro de cuentas y autenticación con JWT en backend y frontend.',
       image: 'chat-app.webp',
       imageAlt: 'Captura de la aplicación de chat',
