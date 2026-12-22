@@ -4,3 +4,11 @@ Iconos de esta carpeta
 - directus, riverpod y tanstack-query usan el logo oficial de cada proyecto, tomado de su repositorio
   (directus/directus, rrousselGit/riverpod, TanStack/query) y colocado sobre un fondo con el mismo formato.
   Los logos y marcas pertenecen a sus respectivos dueños y se usan solo para identificar la tecnología.
+- claude, copilot, gemini y n8n usan el logo oficial de cada herramienta, colocado sobre un fondo con el mismo formato:
+  claude (claude.ai/favicon.svg), copilot (icono "copilot" de GitHub Octicons, primer/octicons),
+  gemini (gstatic.com, el mismo que usa gemini.google.com) y n8n (assets/n8n-logo.png del repositorio n8n-io/n8n).
+  Los logos y marcas pertenecen a sus respectivos dueños y se usan solo para identificar la herramienta.
+- postman y vscode provienen de Skill Icons (MIT), igual que la mayoría.
+- warp y dbeaver usan el logo oficial, colocado sobre un fondo con el mismo formato:
+  warp (warp.dev/img/logos/warp-pixel-icon.svg) y dbeaver (icons/dbeaver256.png del repositorio dbeaver/dbeaver,
+  plugin org.jkiss.dbeaver.ui.app.standalone). Marcas de sus respectivos dueños.
