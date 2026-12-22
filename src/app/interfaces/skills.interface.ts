@@ -3,6 +3,7 @@ export interface Skill {
     subtitle: string;
     description?: string [];
     icons: string [];
+    tools?: string []; // herramientas sin icono: se muestran como etiquetas de texto
 }
 
 export interface Technology {

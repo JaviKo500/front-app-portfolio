@@ -20,13 +20,22 @@
 
         @for (skill of skills; track skill.title) {
             <article appReveal class="group panel p-6">
-                <div class="flex flex-wrap gap-2">
-                    @for (icon of skill.icons; track icon) {
-                        <app-tech-icon [name]="icon" />
-                    }
-                </div>
-                <h3 class="mt-5 text-lg font-bold">{{ skill.title }}</h3>
+                @if (skill.icons.length) {
+                    <div class="mb-5 flex flex-wrap gap-2">
+                        @for (icon of skill.icons; track icon) {
+                            <app-tech-icon [name]="icon" />
+                        }
+                    </div>
+                }
+                <h3 class="text-lg font-bold">{{ skill.title }}</h3>
                 <p class="mt-1 text-sm leading-relaxed text-muted">{{ skill.subtitle }}</p>
+                @if (skill.tools) {
+                    <ul class="mt-4 flex flex-wrap gap-2 text-sm font-medium">
+                        @for (tool of skill.tools; track tool) {
+                            <li class="rounded-full bg-paper px-3 py-1">{{ tool }}</li>
+                        }
+                    </ul>
+                }
             </article>
         }
 

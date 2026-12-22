@@ -37,6 +37,18 @@ export class SkillService {
       title: 'Control de versiones',
       subtitle: 'Uso git para el control de versiones de mi código, además uso GitHub y GitLab para el alojamiento de código remoto.',
       icons: ['git', 'github', 'gitlab']
+    },
+    {
+      title: 'IA y automatización',
+      subtitle: 'Uso asistentes de IA para desarrollar, construyo agentes y automatizo flujos de trabajo con n8n.',
+      icons: ['claude', 'copilot', 'gemini', 'n8n'],
+      tools: ['Claude', 'GitHub Copilot', 'Gemini', 'Agentes de IA', 'n8n']
+    },
+    {
+      title: 'Entorno de desarrollo',
+      subtitle: 'Las herramientas que uso a diario para programar, probar APIs y trabajar con bases de datos.',
+      icons: ['vscode', 'postman', 'dbeaver', 'warp', 'docker'],
+      tools: ['VS Code', 'Postman', 'DBeaver', 'Warp', 'Docker']
     }
   ];
 
