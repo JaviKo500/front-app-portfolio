@@ -9,14 +9,14 @@ export class SkillService {
 
   private _skills: Skill [] = [
     {
-      title: 'Mobile Development',
+      title: 'Desarrollo móvil',
       subtitle: 'Estoy desarrollando aplicaciones android y ios usando el framework flutter.',
       icons: [
         'flutter.png'
       ]
     },
     {
-      title: 'Backend Development',
+      title: 'Desarrollo backend',
       subtitle: 'Estoy desarrollando aplicaciones backend usando spring boot, nodejs con buenos conocimientos en estos frameworks.',
       icons: [
         'node.png',
@@ -24,14 +24,14 @@ export class SkillService {
       ]
     },
     {
-      title: 'FrontEnd Development',
+      title: 'Desarrollo frontend',
       subtitle: 'Estoy desarrollando aplicaciones SPA usando el framework Angular.',
       icons: [
         'angular.png'
       ]
     },
     {
-      title: 'Data Base',
+      title: 'Bases de datos',
       subtitle: 'Uso dos tipos de base de datos',
       description: ['Sql: MySQL - PostgreSQL', ' No-Sql: MongoDB'],
       icons: [
@@ -40,7 +40,7 @@ export class SkillService {
       ]
     },
     {
-      title: 'Version Control System',
+      title: 'Control de versiones',
       subtitle: 'Uso git para el control de versiones de mi código, además uso GitHub y GitLab para el alojamiento de código remoto.',
       icons: [
         'git.png',
@@ -74,7 +74,7 @@ export class SkillService {
       name: 'Me apasiona el código'
     },
     {
-      name: 'Junior Web Developer'
+      name: 'Desarrollador web junior'
     },
     {
       name: 'Rápido aprendizaje'

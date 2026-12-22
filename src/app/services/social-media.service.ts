@@ -9,7 +9,7 @@ export class SocialMediaService {
     {
       name: 'WhatsApp',
       icon: 'fa-brands fa-whatsapp fa-2xl',
-      url: 'https://wa.me/593987535645?text=Hi%20Javier!,%20let%27s%20work%20together'
+      url: 'https://wa.me/593987535645?text=Hola%20Javier,%20trabajemos%20juntos'
     },
     {
       name: 'Gmail',
@@ -17,7 +17,7 @@ export class SocialMediaService {
       url: 'https://mail.google.com/mail/u/0/?fs=1&to=javikogutierrez64@gmail.com&tf=cm'
     },
     {
-      name: 'LinKedin',
+      name: 'LinkedIn',
       icon: 'fa-brands fa-linkedin fa-2xl',
       url: 'https://www.linkedin.com/in/javier-gutierrez-70ba43142'
     },

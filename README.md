@@ -1,27 +1,43 @@
-# AppPortfolio
+# Portafolio de Javier Gutierrez
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.0.2.
+Portafolio personal hecho con Angular 22 (componentes standalone, signals y carga diferida por ruta), Bootstrap 5 y Font Awesome.
 
-## Development server
+Sitio: https://javiko500.github.io/front-app-portfolio/portfolio/home
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## Requisitos
 
-## Code scaffolding
+- Node.js 22 (ver `.nvmrc`)
+- npm
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Desarrollo
 
-## Build
+```bash
+npm install
+npm start
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+La aplicación queda en `http://localhost:4200/`.
 
-## Running unit tests
+## Comandos
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+| Comando | Qué hace |
+| --- | --- |
+| `npm start` | Servidor de desarrollo con recarga automática |
+| `npm run build` | Build de producción en `dist/app-portfolio` |
+| `npm test` | Pruebas unitarias con Vitest |
+| `npm run build:pages` | Build para GitHub Pages y copia de `index.html` a cada ruta |
+| `npm run deploy` | `build:pages` y publicación en la rama `gh-pages` |
 
-## Running end-to-end tests
+## Despliegue
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+GitHub Pages no reescribe las rutas de una SPA, así que `scripts/spa-routes.mjs` copia `index.html` a cada ruta
+para que los enlaces directos respondan 200 en lugar de 404. Si agregas una ruta nueva en `src/app/app.routes.ts`,
+agrégala también en ese script.
 
-## Further help
+## Estructura
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- `src/app/portfolio/pages`: páginas (inicio, habilidades, proyectos, contacto)
+- `src/app/components`: componentes reutilizables
+- `src/app/shared`: barra de navegación y pie de página
+- `src/app/services`: datos de habilidades, redes y tema claro/oscuro
+- `public/assets`: imágenes, iconos y hojas de estilo de los temas

@@ -7,18 +7,22 @@ export const routes: Routes = [
     children: [
       {
         path: 'home',
+        title: 'Javier Gutierrez | Portafolio',
         loadComponent: () => import('./portfolio/pages/home/home.component').then(m => m.HomeComponent)
       },
       {
         path: 'projects',
+        title: 'Proyectos | Javier Gutierrez',
         loadComponent: () => import('./portfolio/pages/projects/projects.component').then(m => m.ProjectsComponent)
       },
       {
         path: 'contactme',
+        title: 'Contacto | Javier Gutierrez',
         loadComponent: () => import('./portfolio/pages/contact-me/contact-me.component').then(m => m.ContactMeComponent)
       },
       {
         path: 'skills',
+        title: 'Habilidades | Javier Gutierrez',
         loadComponent: () => import('./portfolio/pages/skills/skills.component').then(m => m.SkillsComponent)
       },
       {

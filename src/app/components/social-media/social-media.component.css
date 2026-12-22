@@ -2,7 +2,12 @@
     min-height: 121px;
 }
 .card-contact-body{
-    cursor: pointer;
+    display: block;
+    text-decoration: none;
+}
+.card-contact-body:focus-visible{
+    outline: 3px solid #b28cf0;
+    outline-offset: 2px;
 }
 .interest-par{
     width: 200px;

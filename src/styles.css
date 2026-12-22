@@ -4,6 +4,11 @@ body{
     overflow-x: hidden;
 }
 
+/* Las imágenes con width/height reservan su espacio sin deformarse */
+img[width][height]{
+    height: auto;
+}
+
 section{
     padding-top: 50px;
     padding-bottom: 50px;

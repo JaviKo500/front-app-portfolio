@@ -26,10 +26,4 @@ export class SocialMediaComponent implements OnInit {
       return 'interest-impar';
     }
   }
-
-  openNewTab = ( url: string ) => {
-    window.open(url, '_blank')
-    window.focus();
-  }
-
 }
