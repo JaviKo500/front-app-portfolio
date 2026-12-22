@@ -1,8 +1,8 @@
 # Portafolio de Javier Gutierrez
 
-Portafolio personal hecho con Angular 22 (componentes standalone, signals y carga diferida por ruta), Bootstrap 5 y Font Awesome.
+Portafolio personal de una sola página hecho con Angular 22 (componentes standalone y signals), Tailwind CSS 4, iconos Lucide, skill-icons e ilustraciones de unDraw. Tiene modo claro y oscuro.
 
-Sitio: https://javiko500.github.io/front-app-portfolio/portfolio/home
+Sitio: https://javiko500.github.io/front-app-portfolio/
 
 ## Requisitos
 
@@ -25,19 +25,30 @@ La aplicación queda en `http://localhost:4200/`.
 | `npm start` | Servidor de desarrollo con recarga automática |
 | `npm run build` | Build de producción en `dist/app-portfolio` |
 | `npm test` | Pruebas unitarias con Vitest |
-| `npm run build:pages` | Build para GitHub Pages y copia de `index.html` a cada ruta |
+| `npm run build:pages` | Build para GitHub Pages y copia de `index.html` a las rutas antiguas |
 | `npm run deploy` | `build:pages` y publicación en la rama `gh-pages` |
 
 ## Despliegue
 
-GitHub Pages no reescribe las rutas de una SPA, así que `scripts/spa-routes.mjs` copia `index.html` a cada ruta
-para que los enlaces directos respondan 200 en lugar de 404. Si agregas una ruta nueva en `src/app/app.routes.ts`,
-agrégala también en ese script.
+El sitio es una sola página. Las rutas antiguas (`/portfolio/projects`, etc.) redirigen a su sección en
+`src/app/app.routes.ts`. Como GitHub Pages no reescribe rutas, `scripts/spa-routes.mjs` copia `index.html`
+a esas rutas para que los enlaces viejos respondan 200 en lugar de 404.
+
+## Cómo actualizar el contenido
+
+Los textos y datos están en `src/app/services`; no hace falta tocar el HTML:
+
+- `content.service.ts`: navegación, hero, historia, "Qué obtienes", "Cómo trabajo" y "Casos de estudio"
+  (lo pendiente está marcado con `TODO`)
+- `project.service.ts`, `experience.service.ts`, `skill.service.ts`, `social-media.service.ts`
+
+Colores, tipografía y animaciones: `src/styles.css` (variables de `:root` y `.dark`).
 
 ## Estructura
 
-- `src/app/portfolio/pages`: páginas (inicio, habilidades, experiencia, proyectos, contacto)
-- `src/app/components`: componentes reutilizables
+- `src/app/portfolio/sections`: un componente por sección, en el orden de `portfolio.component.html`
+- `src/app/shared/ui`: piezas reutilizables (título de sección, ilustración, icono de tecnología,
+  directivas `appReveal` y `appCountUp`)
 - `src/app/shared`: barra de navegación y pie de página
-- `src/app/services`: datos de habilidades, experiencia, proyectos, redes y tema claro/oscuro
-- `public/assets`: imágenes, iconos, CV y hojas de estilo de los temas
+- `src/app/services`: contenido y tema claro/oscuro
+- `public/assets`: imágenes, iconos, ilustraciones (`img/undraw`) y CV
