@@ -11,7 +11,7 @@ import { RevealDirective } from './reveal.directive';
   imports: [RevealDirective],
   host: { class: 'block' },
   template: `
-    <h2 appReveal="title" class="display text-4xl sm:text-5xl lg:text-6xl">
+    <h2 appReveal="title" class="display text-[min(2.25rem,10.5vw)] sm:text-5xl lg:text-6xl">
       {{ text() }}
       @if (muted()) {
         <span class="text-muted">{{ muted() }}</span>

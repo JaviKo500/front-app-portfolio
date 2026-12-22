@@ -4,7 +4,7 @@
                 md:h-[clamp(22rem,44vw,32rem)] md:grid-cols-[minmax(0,1fr)_clamp(14rem,24vw,22rem)_auto] md:items-center">
 
         <div class="p-6 lg:p-10">
-            <h1 class="display text-[clamp(2.75rem,5.6vw,5.5rem)]">
+            <h1 class="display text-[min(2.75rem,12vw)] md:text-[clamp(2.75rem,5.6vw,4.75rem)]">
                 @for (line of nameLines; track line; let i = $index) {
                     <span class="hero-item block" [style.--delay.ms]="250 + i * 120">{{ line }}</span>
                 }

@@ -17,7 +17,7 @@ colors:
 typography:
   display:
     fontFamily: "Archivo Variable, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.75rem, 7vw, 5.5rem)"
+    fontSize: "clamp(2.75rem, 5.6vw, 4.75rem)"
     fontWeight: 800
     lineHeight: 0.95
     letterSpacing: "-0.02em"
@@ -150,7 +150,7 @@ Las ilustraciones usan su propia escala (`--ill-ink`, `--ill-ink-soft`, `--ill-a
 Una familia hace todo el trabajo. La clase `.display` es la voz del cartel: mayúsculas, peso 800, interletra -0.02em e interlineado 0.95. El resto es Archivo normal.
 
 ### Hierarchy
-- **Display** (800, `clamp(2.75rem, 7vw, 5.5rem)`, 0.95, -0.02em, mayúsculas): el nombre en el hero. Uno por página.
+- **Display** (800, `clamp(2.75rem, 5.6vw, 4.75rem)`, 0.95, -0.02em, mayúsculas): el nombre en el hero. Uno por página.
 - **Headline** (800, 2.25rem / 3rem / 3.75rem según ancho, 0.95, -0.02em, mayúsculas): titulares de sección. La misma voz baja a 1.25rem a 2.25rem para subtítulos de columna, numeración (`01`, `02`) y cifras.
 - **Title** (700, 1.125rem a 1.5rem): nombre de proyecto, cargo, paso del proceso, título de tarjeta.
 - **Body** (400, 1rem; 1.125rem con interlineado relajado en "Mi historia"): párrafos, con ancho máximo de 55 a 65 caracteres.
