@@ -114,9 +114,6 @@ export class SkillService {
     {
       name: 'Trabajo en equipo'
     },
-    {
-      name: 'Inglés: medio-alto'
-    },
   ];
 
   get skills(){
