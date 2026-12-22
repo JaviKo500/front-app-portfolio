@@ -1,23 +1,17 @@
-import { Component, OnInit } from '@angular/core';
-import { FormsModule } from '@angular/forms';
+import { Component, inject } from '@angular/core';
 import { SettingsService } from '../../services/settings.service';
 
 @Component({
-  imports: [FormsModule],
   selector: 'app-switch-theme',
   templateUrl: './switch-theme.component.html',
   styleUrls: ['./switch-theme.component.css']
 })
-export class SwitchThemeComponent implements OnInit {
-  public isDarkTheme: boolean = true;
-  constructor( private _settingsService: SettingsService) { }
+export class SwitchThemeComponent {
+  private _settingsService = inject(SettingsService);
 
-  ngOnInit(): void {
-    this.changeTheme();
-  }
+  public isDarkTheme = this._settingsService.isDarkTheme;
 
   changeTheme = (): void => {
-    this._settingsService.changeTheme(this.isDarkTheme);
+    this._settingsService.toggleTheme();
   }
-
 }
