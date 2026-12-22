@@ -1,0 +1,19 @@
+import { Component, inject, signal } from '@angular/core';
+import { LucideArrowUpRight } from '@lucide/angular';
+import { Project } from '../../../interfaces/project.interface';
+import { ProjectService } from '../../../services/project.service';
+import { IllustrationComponent } from '../../../shared/ui/illustration.component';
+import { RevealDirective } from '../../../shared/ui/reveal.directive';
+import { SectionTitleComponent } from '../../../shared/ui/section-title.component';
+
+@Component({
+  imports: [LucideArrowUpRight, IllustrationComponent, RevealDirective, SectionTitleComponent],
+  selector: 'app-projects',
+  templateUrl: './projects.component.html'
+})
+export class ProjectsComponent {
+  protected projects = inject(ProjectService).projects;
+
+  // Proyecto bajo el cursor (o con foco): su vista previa reemplaza a la ilustración.
+  protected activeProject = signal<Project | null>(null);
+}

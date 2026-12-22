@@ -1,0 +1,58 @@
+<section id="proyectos" class="section container-page">
+    <div class="panel p-6 sm:p-10" (mouseleave)="activeProject.set(null)">
+        <app-section-title text="Proyectos" class="text-center" />
+        <p appReveal class="mx-auto mt-4 max-w-[55ch] text-center text-muted">
+            Proyectos públicos que he desarrollado: librerías de código abierto y aplicaciones personales.
+        </p>
+
+        <div class="mt-10 grid items-start gap-10 lg:grid-cols-2">
+            <!-- Vista previa (solo escritorio): ilustración o captura del proyecto activo -->
+            <div class="relative hidden aspect-[4/3] lg:sticky lg:top-24 lg:block" aria-hidden="true">
+                <app-illustration name="programming"
+                    class="size-full transition-opacity duration-(--duration-base)"
+                    [class.opacity-0]="activeProject()" />
+
+                @for (project of projects; track project.title) {
+                    <div class="absolute inset-0 grid place-items-center transition duration-(--duration-base) ease-(--ease-smooth)"
+                        [class]="activeProject() === project ? 'opacity-100 scale-100' : 'opacity-0 scale-95'">
+                        @if (project.image) {
+                            <img [src]="'assets/img/' + project.image" alt="" loading="lazy"
+                                class="max-h-full rounded-xl shadow-[0_18px_40px_-18px_rgb(0_0_0/0.45)] grayscale">
+                        } @else {
+                            <pre class="w-full overflow-x-auto rounded-xl bg-ink p-6 text-sm text-paper"><code>{{ project.code }}</code></pre>
+                        }
+                    </div>
+                }
+            </div>
+
+            <!-- Lista de proyectos -->
+            <ul>
+                @for (project of projects; track project.title; let i = $index) {
+                    <li appReveal [revealDelay]="i * 100" class="border-b border-line py-5 first:border-t"
+                        (mouseenter)="activeProject.set(project)" (focusin)="activeProject.set(project)">
+                        @if (project.image) {
+                            <img [src]="'assets/img/' + project.image" [alt]="project.imageAlt" width="800" height="450"
+                                loading="lazy" class="mb-4 h-auto w-full rounded-xl grayscale lg:hidden">
+                        }
+                        <h3 class="text-xl font-bold">{{ project.title }}</h3>
+                        <p class="mt-0.5 text-sm font-medium text-muted">{{ project.technologies.join(' · ') }}</p>
+                        <p class="mt-2 max-w-[60ch]">{{ project.description }}</p>
+
+                        <ul class="mt-2 flex flex-wrap gap-x-5 text-sm font-semibold">
+                            @for (link of project.links; track link.url) {
+                                <li>
+                                    <a class="group inline-flex min-h-11 items-center gap-1" [href]="link.url" target="_blank" rel="noopener noreferrer"
+                                        [attr.aria-label]="link.label + ' de ' + project.title">
+                                        <span class="link">{{ link.label }}</span>
+                                        <svg lucideArrowUpRight [size]="14"
+                                            class="transition-transform duration-(--duration-base) ease-(--ease-smooth) group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></svg>
+                                    </a>
+                                </li>
+                            }
+                        </ul>
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+</section>

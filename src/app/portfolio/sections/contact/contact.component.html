@@ -1,0 +1,36 @@
+<section id="contacto" class="section container-page">
+    <div class="panel grid gap-10 p-6 sm:p-10 lg:grid-cols-[3fr_2fr] lg:items-stretch">
+        <div>
+            <h2 appReveal="title" class="display text-4xl sm:text-5xl">
+                ¿Tienes un proyecto? <span class="text-muted">Hablemos.</span>
+            </h2>
+            <p appReveal class="mt-4 text-muted">
+                {{ content.availability }}. También puedes escribirme a
+                <a class="link font-semibold text-ink" [href]="'mailto:' + content.email">{{ content.email }}</a>.
+            </p>
+
+            <form appReveal class="mt-8 space-y-4" (submit)="writeEmail($event)">
+                <div>
+                    <label class="mb-1.5 block text-sm font-semibold" for="contact-name">Nombre</label>
+                    <input class="field" id="contact-name" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div>
+                    <label class="mb-1.5 block text-sm font-semibold" for="contact-message">Mensaje</label>
+                    <textarea class="field" id="contact-message" name="message" rows="5" required
+                        placeholder="Cuéntame qué necesitas"></textarea>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                    <button class="btn btn-solid" type="submit">
+                        Escribir correo
+                        <svg lucideSend [size]="16"></svg>
+                    </button>
+                    <p class="text-sm text-muted">Se abrirá tu aplicación de correo con el mensaje listo.</p>
+                </div>
+            </form>
+        </div>
+
+        <div appReveal [revealDelay]="150" class="grid place-items-center lg:place-items-end">
+            <app-illustration name="mail-sent" class="aspect-[891/800] w-full max-w-sm" />
+        </div>
+    </div>
+</section>

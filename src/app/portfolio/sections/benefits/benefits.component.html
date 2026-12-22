@@ -1,0 +1,26 @@
+<section id="que-obtienes" class="section container-page grid gap-8 lg:grid-cols-[2fr_3fr] lg:gap-10">
+    <div class="lg:pt-4">
+        <app-section-title text="Qué" muted="obtienes" />
+        <app-illustration appReveal name="mobile-coding" class="relative z-10 mt-6 aspect-[969/694] w-full max-w-md lg:ml-auto lg:-mr-24" />
+    </div>
+
+    <div appReveal class="panel p-6 sm:p-10 lg:pl-24">
+        <p class="display text-2xl sm:text-3xl lg:text-4xl">
+            @for (line of content.benefitLines; track line; let last = $last) {
+                <span class="block py-1" [class.text-muted]="last">{{ line }}</span>
+            }
+        </p>
+        <p class="mt-6 max-w-[55ch] text-muted">{{ content.benefitText }}</p>
+
+        <dl class="mt-10 grid grid-cols-3 gap-4">
+            @for (stat of content.stats; track stat.label) {
+                <div class="flex flex-col-reverse justify-end gap-2">
+                    <dt class="text-xs font-semibold uppercase tracking-wide text-muted">{{ stat.label }}</dt>
+                    <dd class="display text-4xl tabular-nums sm:text-6xl">
+                        {{ stat.prefix }}<span [appCountUp]="stat.value"></span>{{ stat.suffix }}
+                    </dd>
+                </div>
+            }
+        </dl>
+    </div>
+</section>

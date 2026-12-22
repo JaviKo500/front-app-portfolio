@@ -1,0 +1,51 @@
+<section id="inicio" class="container-page pt-2 pb-10">
+    <!-- Banner: nombre a la izquierda, foto al centro, roles a la derecha -->
+    <div class="hero-banner relative grid overflow-hidden rounded-[1.25rem] bg-panel-strong
+                md:h-[clamp(22rem,44vw,32rem)] md:grid-cols-[minmax(0,1fr)_clamp(14rem,24vw,22rem)_auto] md:items-center">
+
+        <div class="p-6 lg:p-10">
+            <h1 class="display text-[clamp(2.75rem,5.6vw,5.5rem)]">
+                @for (line of nameLines; track line; let i = $index) {
+                    <span class="hero-item block" [style.--delay.ms]="250 + i * 120">{{ line }}</span>
+                }
+            </h1>
+            <p class="hero-item mt-4 max-w-[28ch] font-medium text-muted md:text-lg" style="--delay: 500ms">
+                {{ content.tagline }}
+            </p>
+        </div>
+
+        <img src="assets/img/javier-gutierrez.webp" width="576" height="576"
+            alt="Foto de Javier Gutierrez" fetchpriority="high"
+            class="hero-item h-80 w-full object-cover object-[center_20%] grayscale contrast-110 dark:brightness-90
+                   md:size-full"
+            style="--delay: 150ms">
+
+        <!-- En móvil los roles van en una fila bajo la foto -->
+        <ul class="hero-item flex flex-wrap gap-x-5 gap-y-1 p-6 text-sm font-bold whitespace-nowrap uppercase tracking-wide
+                   md:flex-col md:items-end md:gap-2 lg:p-10"
+            style="--delay: 600ms">
+            @for (role of content.roles; track role) {
+                <li>{{ role }}</li>
+            }
+        </ul>
+    </div>
+
+    <!-- Acciones -->
+    <div class="hero-item mt-6 flex flex-wrap items-center justify-between gap-4" style="--delay: 750ms">
+        <div class="flex flex-wrap gap-3">
+            <a class="btn btn-solid" routerLink="/" fragment="proyectos">
+                Ver proyectos
+                <svg lucideArrowDown [size]="16"></svg>
+            </a>
+            <a class="btn btn-outline" [href]="content.cvUrl" download>
+                Descargar CV
+                <svg lucideDownload [size]="16"></svg>
+            </a>
+        </div>
+
+        <p class="flex items-center gap-2.5 text-sm font-medium">
+            <span class="pulse-dot relative size-2 rounded-full bg-ink"></span>
+            {{ content.availability }}
+        </p>
+    </div>
+</section>

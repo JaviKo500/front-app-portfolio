@@ -1,0 +1,14 @@
+<section id="casos" class="section container-page">
+    <app-section-title text="Casos de" muted="estudio" />
+
+    <ol class="mt-10">
+        @for (study of content.caseStudies; track study.title; let i = $index) {
+            <li appReveal [revealDelay]="i * 100"
+                class="grid gap-x-6 gap-y-1 border-b border-line py-5 first:border-t sm:grid-cols-[3rem_1fr_1fr] sm:items-baseline">
+                <span class="display text-lg text-muted tabular-nums">0{{ i + 1 }}</span>
+                <h3 class="text-xl font-bold">{{ study.title }}</h3>
+                <p class="text-muted">{{ study.summary }}</p>
+            </li>
+        }
+    </ol>
+</section>

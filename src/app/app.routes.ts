@@ -1,43 +1,20 @@
-import { Routes } from '@angular/router';
+import { inject } from '@angular/core';
+import { Router, Routes } from '@angular/router';
+
+// El sitio es una sola página. Las rutas antiguas redirigen a su sección
+// para que los enlaces viejos sigan funcionando.
+const toSection = (fragment?: string) => () => inject(Router).createUrlTree(['/'], { fragment });
 
 export const routes: Routes = [
   {
-    path: 'portfolio',
-    loadComponent: () => import('./portfolio/portfolio.component').then(m => m.PortfolioComponent),
-    children: [
-      {
-        path: 'home',
-        title: 'Javier Gutierrez | Portafolio',
-        loadComponent: () => import('./portfolio/pages/home/home.component').then(m => m.HomeComponent)
-      },
-      {
-        path: 'experience',
-        title: 'Experiencia | Javier Gutierrez',
-        loadComponent: () => import('./portfolio/pages/experience/experience.component').then(m => m.ExperienceComponent)
-      },
-      {
-        path: 'projects',
-        title: 'Proyectos | Javier Gutierrez',
-        loadComponent: () => import('./portfolio/pages/projects/projects.component').then(m => m.ProjectsComponent)
-      },
-      {
-        path: 'contactme',
-        title: 'Contacto | Javier Gutierrez',
-        loadComponent: () => import('./portfolio/pages/contact-me/contact-me.component').then(m => m.ContactMeComponent)
-      },
-      {
-        path: 'skills',
-        title: 'Habilidades | Javier Gutierrez',
-        loadComponent: () => import('./portfolio/pages/skills/skills.component').then(m => m.SkillsComponent)
-      },
-      {
-        path: '**',
-        redirectTo: 'home'
-      }
-    ]
+    path: '',
+    pathMatch: 'full',
+    title: 'Javier Gutierrez | Portafolio',
+    loadComponent: () => import('./portfolio/portfolio.component').then(m => m.PortfolioComponent)
   },
-  {
-    path: '**',
-    redirectTo: 'portfolio'
-  }
+  { path: 'portfolio/skills', redirectTo: toSection('herramientas') },
+  { path: 'portfolio/experience', redirectTo: toSection('experiencia') },
+  { path: 'portfolio/projects', redirectTo: toSection('proyectos') },
+  { path: 'portfolio/contactme', redirectTo: toSection('contacto') },
+  { path: '**', redirectTo: toSection() }
 ];
