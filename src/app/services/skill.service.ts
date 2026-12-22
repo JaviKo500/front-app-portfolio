@@ -25,8 +25,15 @@ export class SkillService {
     },
     {
       title: 'Bases de datos',
-      subtitle: 'PostgreSQL es mi base de datos principal. En aplicaciones móviles uso Firebase.',
-      icons: ['postgresql', 'firebase']
+      subtitle: 'PostgreSQL es mi base de datos principal. En aplicaciones móviles uso Firebase. En proyectos del trabajo también he usado MySQL y BigQuery.',
+      icons: ['postgresql', 'firebase', 'mysql'],
+      tools: ['PostgreSQL', 'Firebase', 'MySQL', 'BigQuery']
+    },
+    {
+      title: 'Integraciones',
+      subtitle: 'Conecto aplicaciones con servicios externos de mensajería, pagos y correo, y con sistemas de terceros por REST y SOAP.',
+      icons: [],
+      tools: ['Twilio', 'ManyChat', 'REST', 'SOAP']
     },
     {
       title: 'Servidores y despliegue',
