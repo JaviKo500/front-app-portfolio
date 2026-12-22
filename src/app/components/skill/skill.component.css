@@ -1,7 +1,7 @@
 .card {
     margin-bottom: 20px;
 }
-.skill-fa-icon{
-    color: #9a5fed;
-    margin: 18px 6px 0 0;
+.skill-icon{
+    width: 44px;
+    margin: 0 4px 4px 0;
 }

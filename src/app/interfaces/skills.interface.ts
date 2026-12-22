@@ -3,10 +3,14 @@ export interface Skill {
     subtitle: string;
     description?: string [];
     icons: string [];
-    faIcons?: string [];
+}
+
+export interface Technology {
+    name: string;
+    icon: string;
 }
 
 export interface TechLevel {
     level: string;
-    technologies: string [];
+    technologies: Technology [];
 }

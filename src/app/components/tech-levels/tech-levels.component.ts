@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { SkillService } from '../../services/skill.service';
+import { SettingsService } from '../../services/settings.service';
 
 @Component({
   selector: 'app-tech-levels',
@@ -8,4 +9,5 @@ import { SkillService } from '../../services/skill.service';
 })
 export class TechLevelsComponent {
   public techLevels = inject(SkillService).techLevels;
+  public theme = inject(SettingsService).theme;
 }

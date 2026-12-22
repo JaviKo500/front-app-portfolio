@@ -1,4 +1,4 @@
-import { DOCUMENT, Injectable, effect, inject, signal } from '@angular/core';
+import { DOCUMENT, Injectable, computed, effect, inject, signal } from '@angular/core';
 
 @Injectable({
   providedIn: 'root'
@@ -7,11 +7,11 @@ export class SettingsService {
   private _linkThemeCss = inject(DOCUMENT).getElementById('theme');
 
   public readonly isDarkTheme = signal(true);
+  public readonly theme = computed(() => this.isDarkTheme() ? 'dark' : 'light');
 
   constructor() {
     effect(() => {
-      const theme = this.isDarkTheme() ? 'dark' : 'light';
-      this._linkThemeCss?.setAttribute('href', `./assets/css/${theme}.css`);
+      this._linkThemeCss?.setAttribute('href', `./assets/css/${this.theme()}.css`);
     });
   }
 

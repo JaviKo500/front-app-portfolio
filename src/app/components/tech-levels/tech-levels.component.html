@@ -2,8 +2,11 @@
 @for (group of techLevels; track group.level) {
     <p class="level">{{ group.level }}</p>
     <div class="d-flex flex-wrap mb-3">
-        @for (technology of group.technologies; track technology) {
-            <span class="tech">{{ technology }}</span>
+        @for (technology of group.technologies; track technology.name) {
+            <span class="tech">
+                <img src="./assets/icons/skills/{{ technology.icon }}-{{ theme() }}.svg" width="24" height="24" alt="" loading="lazy">
+                {{ technology.name }}
+            </span>
         }
     </div>
 }

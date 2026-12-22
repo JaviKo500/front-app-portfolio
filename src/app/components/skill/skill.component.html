@@ -19,10 +19,7 @@
                 </div>
                 <div class="col-3">
                     @for (icon of skill.icons; track icon) {
-                        <img src="./assets/icons/{{icon}}" alt="" loading="lazy">
-                    }
-                    @for (faIcon of skill.faIcons; track faIcon) {
-                        <i [class]="faIcon + ' fa-2xl skill-fa-icon'" aria-hidden="true"></i>
+                        <img class="skill-icon" src="./assets/icons/skills/{{ icon }}-{{ theme() }}.svg" width="44" height="44" alt="" loading="lazy">
                     }
                 </div>
             </div>

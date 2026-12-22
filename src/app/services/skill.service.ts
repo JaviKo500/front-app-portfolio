@@ -11,63 +11,66 @@ export class SkillService {
     {
       title: 'Desarrollo móvil',
       subtitle: 'Desarrollo aplicaciones para Android y iOS con Flutter, usando Riverpod para el manejo de estado y Firebase para autenticación, datos y notificaciones.',
-      icons: [
-        'flutter.png'
-      ]
+      icons: ['flutter', 'dart']
     },
     {
       title: 'Desarrollo backend',
       subtitle: 'Construyo APIs y lógica de negocio con Node.js, TypeScript y Directus.',
-      icons: [
-        'node.png'
-      ]
+      icons: ['nodejs', 'typescript', 'directus']
     },
     {
       title: 'Desarrollo frontend',
       subtitle: 'Desarrollo aplicaciones web con Vue. También he usado Angular y React en proyectos pequeños y personales.',
-      icons: [],
-      faIcons: [
-        'fa-brands fa-vuejs'
-      ]
+      icons: ['vue']
     },
     {
       title: 'Bases de datos',
       subtitle: 'PostgreSQL es mi base de datos principal. En aplicaciones móviles uso Firebase.',
-      icons: [
-        'postgresql.png'
-      ]
+      icons: ['postgresql', 'firebase']
     },
     {
       title: 'Servidores y despliegue',
       subtitle: 'Manejo lo básico de servidores en AWS y despliego aplicaciones con Docker.',
-      icons: [],
-      faIcons: [
-        'fa-brands fa-aws',
-        'fa-brands fa-docker'
-      ]
+      icons: ['aws', 'docker']
     },
     {
       title: 'Control de versiones',
       subtitle: 'Uso git para el control de versiones de mi código, además uso GitHub y GitLab para el alojamiento de código remoto.',
-      icons: [
-        'git.png',
-        'github.png',
-      ]
+      icons: ['git', 'github', 'gitlab']
     }
   ];
 
   private _techLevels: TechLevel [] = [
     {
       level: 'Domino',
-      technologies: ['Flutter', 'Riverpod', 'Node.js', 'TypeScript', 'Directus', 'Vue', 'PostgreSQL', 'Firebase']
+      technologies: [
+        { name: 'Flutter', icon: 'flutter' },
+        { name: 'Riverpod', icon: 'riverpod' },
+        { name: 'Node.js', icon: 'nodejs' },
+        { name: 'TypeScript', icon: 'typescript' },
+        { name: 'Directus', icon: 'directus' },
+        { name: 'Vue', icon: 'vue' },
+        { name: 'PostgreSQL', icon: 'postgresql' },
+        { name: 'Firebase', icon: 'firebase' }
+      ]
     },
     {
       level: 'He usado en proyectos pequeños y personales',
-      technologies: ['Angular', 'React', 'TanStack Query', 'PHP']
+      technologies: [
+        { name: 'Angular', icon: 'angular' },
+        { name: 'React', icon: 'react' },
+        { name: 'TanStack Query', icon: 'tanstack-query' },
+        { name: 'PHP', icon: 'php' }
+      ]
     },
     {
       level: 'He probado',
-      technologies: ['Spring Boot', 'NestJS', 'MongoDB', 'Supabase']
+      technologies: [
+        { name: 'Spring Boot', icon: 'spring' },
+        { name: 'NestJS', icon: 'nestjs' },
+        { name: 'MongoDB', icon: 'mongodb' },
+        { name: 'Supabase', icon: 'supabase' }
+      ]
     }
   ];
 
