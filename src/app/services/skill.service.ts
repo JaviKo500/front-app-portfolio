@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { Skill } from '../interfaces/skills.interface';
+import { Skill, TechLevel } from '../interfaces/skills.interface';
 import { Interest, Aptitudes } from '../interfaces/interest_aptitud.interface';
 
 @Injectable({
@@ -10,33 +10,40 @@ export class SkillService {
   private _skills: Skill [] = [
     {
       title: 'Desarrollo móvil',
-      subtitle: 'Estoy desarrollando aplicaciones android y ios usando el framework flutter.',
+      subtitle: 'Desarrollo aplicaciones para Android y iOS con Flutter, usando Riverpod para el manejo de estado y Firebase para autenticación, datos y notificaciones.',
       icons: [
         'flutter.png'
       ]
     },
     {
       title: 'Desarrollo backend',
-      subtitle: 'Estoy desarrollando aplicaciones backend usando spring boot, nodejs con buenos conocimientos en estos frameworks.',
+      subtitle: 'Construyo APIs y lógica de negocio con Node.js, TypeScript y Directus.',
       icons: [
-        'node.png',
-        'spring.png'
+        'node.png'
       ]
     },
     {
       title: 'Desarrollo frontend',
-      subtitle: 'Estoy desarrollando aplicaciones SPA usando el framework Angular.',
-      icons: [
-        'angular.png'
+      subtitle: 'Desarrollo aplicaciones web con Vue. También he usado Angular y React en proyectos pequeños y personales.',
+      icons: [],
+      faIcons: [
+        'fa-brands fa-vuejs'
       ]
     },
     {
       title: 'Bases de datos',
-      subtitle: 'Uso dos tipos de base de datos',
-      description: ['Sql: MySQL - PostgreSQL', ' No-Sql: MongoDB'],
+      subtitle: 'PostgreSQL es mi base de datos principal. En aplicaciones móviles uso Firebase.',
       icons: [
-        'postgresql.png',
-        'mongodb.png'
+        'postgresql.png'
+      ]
+    },
+    {
+      title: 'Servidores y despliegue',
+      subtitle: 'Manejo lo básico de servidores en AWS y despliego aplicaciones con Docker.',
+      icons: [],
+      faIcons: [
+        'fa-brands fa-aws',
+        'fa-brands fa-docker'
       ]
     },
     {
@@ -48,6 +55,22 @@ export class SkillService {
       ]
     }
   ];
+
+  private _techLevels: TechLevel [] = [
+    {
+      level: 'Domino',
+      technologies: ['Flutter', 'Riverpod', 'Node.js', 'TypeScript', 'Directus', 'Vue', 'PostgreSQL', 'Firebase']
+    },
+    {
+      level: 'He usado en proyectos pequeños y personales',
+      technologies: ['Angular', 'React', 'TanStack Query', 'PHP']
+    },
+    {
+      level: 'He probado',
+      technologies: ['Spring Boot', 'NestJS', 'MongoDB', 'Supabase']
+    }
+  ];
+
   private _interests: Interest [] = [
     {
       name: 'Fútbol'
@@ -74,9 +97,6 @@ export class SkillService {
       name: 'Me apasiona el código'
     },
     {
-      name: 'Desarrollador web junior'
-    },
-    {
       name: 'Rápido aprendizaje'
     },
     {
@@ -98,6 +118,9 @@ export class SkillService {
 
   get skills(){
     return [...this._skills];
+  }
+  get techLevels(){
+    return [...this._techLevels];
   }
   get interests(){
     return [...this._interests];

@@ -21,6 +21,9 @@
                     @for (icon of skill.icons; track icon) {
                         <img src="./assets/icons/{{icon}}" alt="" loading="lazy">
                     }
+                    @for (faIcon of skill.faIcons; track faIcon) {
+                        <i [class]="faIcon + ' fa-2xl skill-fa-icon'" aria-hidden="true"></i>
+                    }
                 </div>
             </div>
         </div>

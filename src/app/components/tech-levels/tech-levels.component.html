@@ -1,0 +1,9 @@
+<h5>Tecnologías</h5>
+@for (group of techLevels; track group.level) {
+    <p class="level">{{ group.level }}</p>
+    <div class="d-flex flex-wrap mb-3">
+        @for (technology of group.technologies; track technology) {
+            <span class="tech">{{ technology }}</span>
+        }
+    </div>
+}
