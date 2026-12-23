@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { ExperienceService } from '../../../services/experience.service';
+import { LanguageService } from '../../../services/language.service';
 import { RevealDirective } from '../../../shared/ui/reveal.directive';
 import { SectionTitleComponent } from '../../../shared/ui/section-title.component';
 
@@ -9,6 +10,10 @@ import { SectionTitleComponent } from '../../../shared/ui/section-title.componen
   templateUrl: './experience.component.html'
 })
 export class ExperienceComponent {
+  private _language = inject(LanguageService);
+  protected text = this._language.text;
+  protected t = this._language.t;
+
   private _experienceService = inject(ExperienceService);
 
   protected experiences = this._experienceService.experiences;

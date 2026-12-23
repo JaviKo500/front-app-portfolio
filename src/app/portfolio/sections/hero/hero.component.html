@@ -10,12 +10,12 @@
                 }
             </h1>
             <p class="hero-item mt-4 max-w-[28ch] font-medium text-muted md:text-lg" style="--delay: 500ms">
-                {{ content.tagline }}
+                {{ text().hero.tagline }}
             </p>
         </div>
 
         <img src="assets/img/javier-gutierrez.webp" width="576" height="576"
-            alt="Foto de Javier Gutierrez" fetchpriority="high"
+            [alt]="text().hero.photoAlt" fetchpriority="high"
             class="hero-item h-80 w-full object-cover object-[center_20%] grayscale contrast-110 dark:brightness-90
                    md:size-full"
             style="--delay: 150ms">
@@ -24,7 +24,7 @@
         <ul class="hero-item flex flex-wrap gap-x-5 gap-y-1 p-6 text-sm font-bold whitespace-nowrap uppercase tracking-wide
                    md:flex-col md:items-end md:gap-2 lg:p-10"
             style="--delay: 600ms">
-            @for (role of content.roles; track role) {
+            @for (role of text().hero.roles; track $index) {
                 <li>{{ role }}</li>
             }
         </ul>
@@ -33,19 +33,19 @@
     <!-- Acciones -->
     <div class="hero-item mt-6 flex flex-wrap items-center justify-between gap-4" style="--delay: 750ms">
         <div class="flex flex-wrap gap-3">
-            <a class="btn btn-solid" routerLink="/" fragment="proyectos">
-                Ver proyectos
+            <a class="btn btn-solid" [routerLink]="homePath()" fragment="proyectos">
+                {{ text().hero.projectsButton }}
                 <svg lucideArrowDown [size]="16"></svg>
             </a>
-            <a class="btn btn-outline" [href]="content.cvUrl" download>
-                Descargar CV
+            <a class="btn btn-outline" [href]="text().hero.cvUrl" download>
+                {{ text().hero.cvButton }}
                 <svg lucideDownload [size]="16"></svg>
             </a>
         </div>
 
         <p class="flex items-center gap-2.5 text-sm font-medium">
             <span class="pulse-dot relative size-2 rounded-full bg-ink"></span>
-            {{ content.availability }}
+            {{ text().availability }}
         </p>
     </div>
 </section>

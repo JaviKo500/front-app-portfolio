@@ -1,21 +1,34 @@
 <header class="sticky top-0 z-50 bg-paper">
-    <nav class="container-page flex h-16 items-center justify-between gap-4" aria-label="Principal">
-        <a routerLink="/" class="flex items-center gap-1.5 text-sm font-medium" (click)="closeMenu()">
-            <svg lucideMapPin [size]="16"></svg>
+    <nav class="container-page flex h-16 items-center justify-between gap-2" [attr.aria-label]="text().nav.label">
+        <a [routerLink]="homePath()" class="flex items-center gap-1.5 text-sm font-medium" (click)="closeMenu()">
+            <svg lucideMapPin [size]="16" class="max-[359px]:hidden"></svg>
             {{ content.location }}
         </a>
 
         <div class="flex items-center gap-1">
             <!-- Enlaces en escritorio -->
-            <ul class="hidden items-center gap-7 pr-5 text-sm font-medium md:flex">
+            <ul class="hidden items-center gap-5 pr-3 lg:gap-7 lg:pr-5 text-sm font-medium md:flex">
                 @for (link of content.navLinks; track link.section) {
-                    <li><a class="link" routerLink="/" [fragment]="link.section">{{ link.label }}</a></li>
+                    <li><a class="link" [routerLink]="homePath()" [fragment]="link.section">{{ text().nav[link.label] }}</a></li>
+                }
+            </ul>
+
+            <!-- Idiomas -->
+            <ul class="flex items-center text-sm font-medium" [attr.aria-label]="text().nav.language">
+                @for (language of languages; track language.code) {
+                    <li>
+                        <a class="grid min-h-11 place-items-center px-1.5 uppercase" [href]="language.href"
+                            [class]="language.code === lang() ? 'font-bold' : 'text-muted hover:text-ink'"
+                            [attr.lang]="language.code" [attr.hreflang]="language.code" [attr.aria-label]="language.name"
+                            [attr.aria-current]="language.code === lang() ? 'true' : null"
+                            (click)="useLanguage($event, language.code)">{{ language.code }}</a>
+                    </li>
                 }
             </ul>
 
             <button type="button" class="grid size-11 place-items-center rounded-lg hover:bg-panel"
                 (click)="toggleTheme()"
-                [attr.aria-label]="isDarkTheme() ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'">
+                [attr.aria-label]="isDarkTheme() ? text().nav.lightMode : text().nav.darkMode">
                 @if (isDarkTheme()) {
                     <svg lucideSun [size]="18"></svg>
                 } @else {
@@ -25,7 +38,7 @@
 
             <button type="button" class="grid size-11 place-items-center rounded-lg hover:bg-panel md:hidden"
                 (click)="toggleMenu()" aria-controls="menu-movil" [attr.aria-expanded]="isMenuOpen()"
-                [attr.aria-label]="isMenuOpen() ? 'Cerrar menú' : 'Abrir menú'">
+                [attr.aria-label]="isMenuOpen() ? text().nav.closeMenu : text().nav.openMenu">
                 @if (isMenuOpen()) {
                     <svg lucideX [size]="20"></svg>
                 } @else {
@@ -40,8 +53,8 @@
         <ul id="menu-movil" class="container-page border-t border-line pb-4 md:hidden">
             @for (link of content.navLinks; track link.section) {
                 <li class="border-b border-line">
-                    <a class="display block py-4 text-2xl" routerLink="/" [fragment]="link.section" (click)="closeMenu()">
-                        {{ link.label }}
+                    <a class="display block py-4 text-2xl" [routerLink]="homePath()" [fragment]="link.section" (click)="closeMenu()">
+                        {{ text().nav[link.label] }}
                     </a>
                 </li>
             }

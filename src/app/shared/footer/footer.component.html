@@ -1,9 +1,9 @@
 <footer class="container-page pb-10">
     <ul class="flex flex-wrap gap-x-6 gap-y-1 border-t border-line pt-6 text-sm font-medium">
-        @for (social of socialMedias; track social.name) {
+        @for (social of socialMedias; track social.url) {
             <li>
                 <a class="group inline-flex min-h-11 items-center gap-1" [href]="social.url" target="_blank" rel="noopener noreferrer">
-                    <span class="link">{{ social.name }}</span>
+                    <span class="link">{{ t(social.name) }}</span>
                     <svg lucideArrowUpRight [size]="14"
                         class="transition-transform duration-(--duration-base) ease-(--ease-smooth) group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></svg>
                 </a>
@@ -11,6 +11,6 @@
         }
     </ul>
     <p class="mt-4 text-sm text-muted">
-        &copy; {{ year }} {{ content.name }}. Todos los derechos reservados.
+        &copy; {{ year }} {{ content.name }}. {{ text().footer.rights }}
     </p>
 </footer>

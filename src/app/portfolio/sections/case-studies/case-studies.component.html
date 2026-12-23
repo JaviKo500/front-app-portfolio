@@ -1,5 +1,5 @@
 <section id="casos" class="section container-page">
-    <app-section-title text="Casos de" muted="estudio" />
+    <app-section-title [text]="text().caseStudies.title" [muted]="text().caseStudies.titleMuted" />
 
     <ol class="mt-10">
         @for (study of content.caseStudies; track study.title; let i = $index) {

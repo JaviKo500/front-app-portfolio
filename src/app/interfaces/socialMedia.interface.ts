@@ -1,4 +1,6 @@
+import { Text } from '../i18n/languages';
+
 export interface SocialMedia {
-    name: string;
+    name: Text;
     url: string;
 }

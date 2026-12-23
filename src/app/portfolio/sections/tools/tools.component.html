@@ -1,12 +1,12 @@
 <section id="herramientas" class="section container-page">
-    <app-section-title text="Herramientas" />
+    <app-section-title [text]="text().tools.title" />
 
     <!-- Columnas tipo mosaico: cada panel ocupa el alto de su contenido -->
     <div class="mt-10 gap-4 md:columns-2 lg:columns-3 [&>*]:mb-4 [&>*]:break-inside-avoid">
         <article appReveal class="panel bg-panel-strong p-6">
-            <h3 class="text-lg font-bold">Tecnologías</h3>
-            @for (group of techLevels; track group.level) {
-                <p class="mt-5 text-sm font-medium text-muted">{{ group.level }}</p>
+            <h3 class="text-lg font-bold">{{ text().tools.technologies }}</h3>
+            @for (group of techLevels; track group) {
+                <p class="mt-5 text-sm font-medium text-muted">{{ t(group.level) }}</p>
                 <ul class="mt-2 flex flex-wrap gap-2">
                     @for (technology of group.technologies; track technology.name) {
                         <li class="group flex items-center gap-2 rounded-full bg-paper py-1 pr-3 pl-1 text-sm font-medium">
@@ -18,7 +18,7 @@
             }
         </article>
 
-        @for (skill of skills; track skill.title) {
+        @for (skill of skills; track skill) {
             <article appReveal class="group panel p-6">
                 @if (skill.icons.length) {
                     <div class="mb-5 flex flex-wrap gap-2">
@@ -27,12 +27,12 @@
                         }
                     </div>
                 }
-                <h3 class="text-lg font-bold">{{ skill.title }}</h3>
-                <p class="mt-1 text-sm leading-relaxed text-muted">{{ skill.subtitle }}</p>
+                <h3 class="text-lg font-bold">{{ t(skill.title) }}</h3>
+                <p class="mt-1 text-sm leading-relaxed text-muted">{{ t(skill.subtitle) }}</p>
                 @if (skill.tools) {
                     <ul class="mt-4 flex flex-wrap gap-2 text-sm font-medium">
                         @for (tool of skill.tools; track tool) {
-                            <li class="rounded-full bg-paper px-3 py-1">{{ tool }}</li>
+                            <li class="rounded-full bg-paper px-3 py-1">{{ t(tool) }}</li>
                         }
                     </ul>
                 }
@@ -40,19 +40,19 @@
         }
 
         <article appReveal class="panel p-6">
-            <h3 class="text-lg font-bold">Aptitudes</h3>
+            <h3 class="text-lg font-bold">{{ text().tools.aptitudes }}</h3>
             <ul class="mt-3 space-y-1.5 text-sm text-muted">
-                @for (aptitude of aptitudes; track aptitude.name) {
-                    <li>{{ aptitude.name }}</li>
+                @for (aptitude of aptitudes; track aptitude) {
+                    <li>{{ t(aptitude.name) }}</li>
                 }
             </ul>
         </article>
 
         <article appReveal class="panel p-6">
-            <h3 class="text-lg font-bold">Intereses</h3>
+            <h3 class="text-lg font-bold">{{ text().tools.interests }}</h3>
             <ul class="mt-3 flex flex-wrap gap-2 text-sm font-medium">
-                @for (interest of interests; track interest.name) {
-                    <li class="rounded-full bg-paper px-3 py-1">{{ interest.name }}</li>
+                @for (interest of interests; track interest) {
+                    <li class="rounded-full bg-paper px-3 py-1">{{ t(interest.name) }}</li>
                 }
             </ul>
         </article>

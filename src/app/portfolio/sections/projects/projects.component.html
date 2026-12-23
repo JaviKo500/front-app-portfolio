@@ -1,8 +1,8 @@
 <section id="proyectos" class="section container-page">
     <div class="panel p-6 sm:p-10" (mouseleave)="activeProject.set(null)">
-        <app-section-title text="Proyectos" class="text-center" />
+        <app-section-title [text]="text().projects.title" class="text-center" />
         <p appReveal class="mx-auto mt-4 max-w-[55ch] text-center text-muted">
-            Proyectos públicos que he desarrollado: librerías de código abierto y aplicaciones personales.
+            {{ text().projects.intro }}
         </p>
 
         <div class="mt-10 grid items-start gap-10 lg:grid-cols-2">
@@ -31,24 +31,24 @@
                     <li appReveal [revealDelay]="i * 100" class="group/project border-b border-line py-5 first:border-t"
                         (mouseenter)="activeProject.set(project)" (focusin)="activeProject.set(project)">
                         @if (project.image) {
-                            <img appInFocus [src]="'assets/img/' + project.image" [alt]="project.imageAlt" width="800" height="450"
+                            <img appInFocus [src]="'assets/img/' + project.image" [alt]="project.imageAlt ? t(project.imageAlt) : ''" width="800" height="450"
                                 loading="lazy" class="mb-4 h-auto w-full rounded-xl grayscale transition duration-(--duration-base) group-hover/project:grayscale-0 group-focus-within/project:grayscale-0 in-focus:grayscale-0 lg:hidden">
                         }
                         <h3 class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xl font-bold">
                             {{ project.title }}
                             @if (project.status) {
-                                <span class="rounded-full border border-line px-2.5 py-0.5 text-xs font-medium text-muted">{{ project.status }}</span>
+                                <span class="rounded-full border border-line px-2.5 py-0.5 text-xs font-medium text-muted">{{ t(project.status) }}</span>
                             }
                         </h3>
                         <p class="mt-0.5 text-sm font-medium text-muted">{{ project.technologies.join(' · ') }}</p>
-                        <p class="mt-2 max-w-[60ch]">{{ project.description }}</p>
+                        <p class="mt-2 max-w-[60ch]">{{ t(project.description) }}</p>
 
                         <ul class="mt-2 flex flex-wrap gap-x-5 text-sm font-semibold">
                             @for (link of project.links; track link.url) {
                                 <li>
                                     <a class="group inline-flex min-h-11 items-center gap-1" [href]="link.url" target="_blank" rel="noopener noreferrer"
-                                        [attr.aria-label]="link.label + ' de ' + project.title">
-                                        <span class="link">{{ link.label }}</span>
+                                        [attr.aria-label]="text().projects.linkLabel(t(link.label), project.title)">
+                                        <span class="link">{{ t(link.label) }}</span>
                                         <svg lucideArrowUpRight [size]="14"
                                             class="transition-transform duration-(--duration-base) ease-(--ease-smooth) group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></svg>
                                     </a>

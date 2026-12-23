@@ -1,15 +1,17 @@
+import { Localized, Text } from '../i18n/languages';
+
 export interface ProjectLink {
-    label: string;
+    label: Text;
     url: string;
 }
 
 export interface Project {
     title: string;
-    description: string;
+    description: Localized;
     image?: string;
-    imageAlt?: string;
+    imageAlt?: Localized;
     code?: string;
-    status?: string; // aviso corto junto al título, por ejemplo "Descontinuado"
+    status?: Localized; // aviso corto junto al título, por ejemplo "Descontinuado"
     technologies: string [];
     links: ProjectLink [];
 }

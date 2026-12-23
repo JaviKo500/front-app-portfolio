@@ -7,7 +7,7 @@ import { SocialMedia } from '../interfaces/socialMedia.interface';
 export class SocialMediaService {
   private _socilaMedias: SocialMedia [] = [
     {
-      name: 'Correo',
+      name: { es: 'Correo', en: 'Email' },
       url: 'mailto:javikogutierrez64@gmail.com'
     },
     {

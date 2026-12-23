@@ -9,51 +9,78 @@ export class SkillService {
 
   private _skills: Skill [] = [
     {
-      title: 'Desarrollo móvil',
-      subtitle: 'Desarrollo aplicaciones para Android y iOS con Flutter, usando Riverpod para el manejo del estado y Firebase para autenticación, datos y notificaciones.',
+      title: { es: 'Desarrollo móvil', en: 'Mobile development' },
+      subtitle: {
+        es: 'Desarrollo aplicaciones para Android y iOS con Flutter, usando Riverpod para el manejo del estado y Firebase para autenticación, datos y notificaciones.',
+        en: 'I build apps for Android and iOS with Flutter, using Riverpod for state management and Firebase for authentication, data and notifications.'
+      },
       icons: ['flutter', 'dart']
     },
     {
-      title: 'Desarrollo backend',
-      subtitle: 'Construyo APIs y lógica de negocio con Node.js, TypeScript y Directus.',
+      title: { es: 'Desarrollo backend', en: 'Backend development' },
+      subtitle: {
+        es: 'Construyo APIs y lógica de negocio con Node.js, TypeScript y Directus.',
+        en: 'I build APIs and business logic with Node.js, TypeScript and Directus.'
+      },
       icons: ['nodejs', 'typescript', 'directus']
     },
     {
-      title: 'Desarrollo frontend',
-      subtitle: 'Desarrollo aplicaciones web con Vue. También he usado Angular y React en proyectos pequeños y personales.',
+      title: { es: 'Desarrollo frontend', en: 'Frontend development' },
+      subtitle: {
+        es: 'Desarrollo aplicaciones web con Vue. También he usado Angular y React en proyectos pequeños y personales.',
+        en: 'I build web apps with Vue. I have also used Angular and React in small and personal projects.'
+      },
       icons: ['vue']
     },
     {
-      title: 'Bases de datos',
-      subtitle: 'PostgreSQL es mi base de datos principal. En aplicaciones móviles uso Firebase. En proyectos del trabajo también he usado MySQL y BigQuery.',
+      title: { es: 'Bases de datos', en: 'Databases' },
+      subtitle: {
+        es: 'PostgreSQL es mi base de datos principal. En aplicaciones móviles uso Firebase. En proyectos del trabajo también he usado MySQL y BigQuery.',
+        en: 'PostgreSQL is my main database. In mobile apps I use Firebase. In work projects I have also used MySQL and BigQuery.'
+      },
       icons: ['postgresql', 'firebase', 'mysql'],
       tools: ['PostgreSQL', 'Firebase', 'MySQL', 'BigQuery']
     },
     {
-      title: 'Integraciones',
-      subtitle: 'Conecto aplicaciones con servicios externos de mensajería, pagos y correo, y con sistemas de terceros por REST y SOAP.',
+      title: { es: 'Integraciones', en: 'Integrations' },
+      subtitle: {
+        es: 'Conecto aplicaciones con servicios externos de mensajería, pagos y correo, y con sistemas de terceros por REST y SOAP.',
+        en: 'I connect applications with external messaging, payment and email services, and with third-party systems over REST and SOAP.'
+      },
       icons: [],
       tools: ['Twilio', 'ManyChat', 'REST', 'SOAP']
     },
     {
-      title: 'Servidores y despliegue',
-      subtitle: 'Manejo lo básico de servidores en AWS y despliego aplicaciones con Docker.',
+      title: { es: 'Servidores y despliegue', en: 'Servers and deployment' },
+      subtitle: {
+        es: 'Manejo lo básico de servidores en AWS y despliego aplicaciones con Docker.',
+        en: 'I know the basics of AWS servers and deploy applications with Docker.'
+      },
       icons: ['aws', 'docker']
     },
     {
-      title: 'Control de versiones',
-      subtitle: 'Uso Git para el control de versiones, y GitHub y GitLab para alojar los repositorios.',
+      title: { es: 'Control de versiones', en: 'Version control' },
+      subtitle: {
+        es: 'Uso Git para el control de versiones, y GitHub y GitLab para alojar los repositorios.',
+        en: 'I use Git for version control, and GitHub and GitLab to host repositories.'
+      },
       icons: ['git', 'github', 'gitlab']
     },
     {
-      title: 'IA y automatización',
-      subtitle: 'Uso asistentes de IA para desarrollar, construyo agentes y automatizo flujos de trabajo con n8n.',
+      title: { es: 'IA y automatización', en: 'AI and automation' },
+      subtitle: {
+        es: 'Uso asistentes de IA para desarrollar, construyo agentes y automatizo flujos de trabajo con n8n.',
+        en: 'I use AI assistants for development, build agents and automate workflows with n8n.'
+      },
       icons: ['claude', 'copilot', 'gemini', 'n8n'],
-      tools: ['Claude', 'GitHub Copilot', 'Gemini', 'Agentes de IA', 'n8n']
+      tools: ['Claude', 'GitHub Copilot', 'Gemini', { es: 'Agentes de IA', en: 'AI agents' }, 'n8n']
     },
     {
-      title: 'Entorno de desarrollo',
-      subtitle: 'Las herramientas que uso a diario para programar, probar APIs y trabajar con bases de datos.',
+      title: { es: 'Entorno de desarrollo', en: 'Development environment' },
+      subtitle: {
+        es: 'Las herramientas que uso a diario para programar, probar APIs y trabajar con bases de datos.',
+        en: 'The tools I use every day to code, test APIs and work with databases.'
+      },
       icons: ['vscode', 'postman', 'dbeaver', 'warp', 'docker'],
       tools: ['VS Code', 'Postman', 'DBeaver', 'Warp', 'Docker']
     }
@@ -61,7 +88,7 @@ export class SkillService {
 
   private _techLevels: TechLevel [] = [
     {
-      level: 'Domino',
+      level: { es: 'Domino', en: 'Proficient' },
       technologies: [
         { name: 'Flutter', icon: 'flutter' },
         { name: 'Riverpod', icon: 'riverpod' },
@@ -74,7 +101,10 @@ export class SkillService {
       ]
     },
     {
-      level: 'He usado en proyectos pequeños y personales',
+      level: {
+        es: 'He usado en proyectos pequeños y personales',
+        en: 'Used in small and personal projects'
+      },
       technologies: [
         { name: 'Angular', icon: 'angular' },
         { name: 'React', icon: 'react' },
@@ -83,7 +113,7 @@ export class SkillService {
       ]
     },
     {
-      level: 'He probado',
+      level: { es: 'He probado', en: 'Tried' },
       technologies: [
         { name: 'Spring Boot', icon: 'spring' },
         { name: 'NestJS', icon: 'nestjs' },
@@ -95,43 +125,43 @@ export class SkillService {
 
   private _interests: Interest [] = [
     {
-      name: 'Fútbol'
+      name: { es: 'Fútbol', en: 'Soccer' }
     },
     {
-      name: 'Ver películas'
+      name: { es: 'Ver películas', en: 'Watching movies' }
     },
     {
-      name: 'Escuchar música'
+      name: { es: 'Escuchar música', en: 'Listening to music' }
     },
     {
-      name: 'Matemáticas'
+      name: { es: 'Matemáticas', en: 'Math' }
     },
     {
-      name: 'Pescar'
+      name: { es: 'Pescar', en: 'Fishing' }
     },
     {
-      name: 'Viajar'
+      name: { es: 'Viajar', en: 'Traveling' }
     },
   ];
 
   private _aptitudes: Aptitudes [] = [
     {
-      name: 'Pasión por el código'
+      name: { es: 'Pasión por el código', en: 'Passion for code' }
     },
     {
-      name: 'Aprendizaje rápido'
+      name: { es: 'Aprendizaje rápido', en: 'Fast learning' }
     },
     {
-      name: 'Capacidad de adaptación'
+      name: { es: 'Capacidad de adaptación', en: 'Adaptability' }
     },
     {
-      name: 'Proactividad'
+      name: { es: 'Proactividad', en: 'Proactivity' }
     },
     {
-      name: 'Perseverancia'
+      name: { es: 'Perseverancia', en: 'Perseverance' }
     },
     {
-      name: 'Trabajo en equipo'
+      name: { es: 'Trabajo en equipo', en: 'Teamwork' }
     },
   ];
 

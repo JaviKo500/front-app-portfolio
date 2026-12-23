@@ -1,18 +1,15 @@
+import { Localized } from '../i18n/languages';
+
 export interface NavLink {
-    label: string;
-    section: string; // id de la sección a la que salta
+    label: 'story' | 'projects' | 'experience' | 'tools' | 'contact'; // texto en "nav" de src/app/i18n
+    section: string; // id de la sección a la que salta; es igual en todos los idiomas
 }
 
 export interface Stat {
     value: number;
-    prefix?: string;
-    suffix?: string;
-    label: string;
-}
-
-export interface Step {
-    title: string;
-    description: string;
+    prefix?: Localized;
+    suffix?: Localized;
+    label: Localized;
 }
 
 export interface CaseStudy {

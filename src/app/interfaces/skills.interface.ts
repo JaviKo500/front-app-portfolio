@@ -1,9 +1,10 @@
+import { Localized, Text } from '../i18n/languages';
+
 export interface Skill {
-    title: string;
-    subtitle: string;
-    description?: string [];
+    title: Localized;
+    subtitle: Localized;
     icons: string [];
-    tools?: string []; // herramientas sin icono: se muestran como etiquetas de texto
+    tools?: Text []; // herramientas sin icono: se muestran como etiquetas de texto
 }
 
 export interface Technology {
@@ -12,6 +13,6 @@ export interface Technology {
 }
 
 export interface TechLevel {
-    level: string;
+    level: Localized;
     technologies: Technology [];
 }

@@ -1,12 +1,12 @@
 <section id="historia" class="section container-page">
     <div class="mx-auto max-w-3xl text-center">
-        <app-section-title text="Mi" muted="historia" />
-        <p appReveal class="mt-5 text-lg font-medium">{{ content.storyLead }}</p>
+        <app-section-title [text]="text().story.title" [muted]="text().story.titleMuted" />
+        <p appReveal class="mt-5 text-lg font-medium">{{ text().story.lead }}</p>
     </div>
 
     <div class="mx-auto mt-10 grid max-w-5xl items-end gap-8 md:grid-cols-[3fr_2fr]">
         <div class="space-y-5 border-t border-line pt-6 text-lg leading-relaxed">
-            @for (paragraph of content.story; track paragraph; let i = $index) {
+            @for (paragraph of text().story.paragraphs; track $index; let i = $index) {
                 <p appReveal [revealDelay]="i * 120" class="max-w-[65ch]">{{ paragraph }}</p>
             }
         </div>

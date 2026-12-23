@@ -1,10 +1,10 @@
 <section id="proceso" class="section container-page grid items-center gap-10 lg:grid-cols-[1fr_1fr_1.2fr]">
-    <app-section-title text="Cómo" muted="trabajo" />
+    <app-section-title [text]="text().process.title" [muted]="text().process.titleMuted" />
 
     <app-illustration appReveal name="software-engineer" class="mx-auto aspect-[960/616] w-full max-w-sm" />
 
     <ol>
-        @for (step of content.steps; track step.title; let i = $index) {
+        @for (step of text().process.steps; track $index; let i = $index) {
             <li appReveal [revealDelay]="i * 100" class="flex gap-4 border-b border-line py-4 first:border-t">
                 <span class="display w-10 shrink-0 text-2xl text-muted tabular-nums">0{{ i + 1 }}</span>
                 <div>

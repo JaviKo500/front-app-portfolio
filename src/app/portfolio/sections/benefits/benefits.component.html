@@ -1,24 +1,24 @@
 <section id="que-obtienes" class="section container-page grid gap-8 lg:grid-cols-[2fr_3fr] lg:gap-10">
     <div class="lg:pt-4">
-        <app-section-title text="Qué" muted="obtienes" />
+        <app-section-title [text]="text().benefits.title" [muted]="text().benefits.titleMuted" />
         <app-illustration appReveal name="mobile-coding" class="relative z-10 mt-6 aspect-[969/694] w-full max-w-md lg:ml-auto lg:-mr-24" />
     </div>
 
     <div appReveal class="panel p-6 sm:p-10 lg:pl-24">
         <p class="display text-2xl sm:text-3xl lg:text-4xl">
-            @for (line of content.benefitLines; track line; let last = $last) {
+            @for (line of text().benefits.lines; track $index; let last = $last) {
                 <span class="block py-1" [class.text-muted]="last">{{ line }}</span>
             }
         </p>
-        <p class="mt-6 max-w-[55ch] text-muted">{{ content.benefitText }}</p>
+        <p class="mt-6 max-w-[55ch] text-muted">{{ text().benefits.text }}</p>
 
         <!-- En móvil cada cifra va en una fila, con su texto al lado -->
         <dl class="mt-10 grid gap-4 sm:grid-cols-3">
-            @for (stat of content.stats; track stat.label) {
+            @for (stat of content.stats; track stat) {
                 <div class="flex flex-row-reverse items-center justify-end gap-4 sm:flex-col-reverse sm:items-stretch sm:gap-2">
-                    <dt class="text-xs font-semibold uppercase tracking-wide text-muted">{{ stat.label }}</dt>
+                    <dt class="text-xs font-semibold uppercase tracking-wide text-muted">{{ t(stat.label) }}</dt>
                     <dd class="display min-w-14 text-4xl tabular-nums sm:text-6xl">
-                        {{ stat.prefix }}<span [appCountUp]="stat.value"></span>{{ stat.suffix }}
+                        {{ t(stat.prefix ?? '') }}<span [appCountUp]="stat.value"></span>{{ t(stat.suffix ?? '') }}
                     </dd>
                 </div>
             }

@@ -1,12 +1,14 @@
+import { Localized, Text } from '../i18n/languages';
+
 export interface Experience {
-    role: string;
-    company: string;
-    period: string;
-    location?: string;
-    highlights: string [];
+    role: Localized;
+    company: Text;
+    period: Localized;
+    location?: Localized;
+    highlights: Localized<string []>;
 }
 
 export interface Education {
-    title: string;
-    place: string;
+    title: Localized;
+    place: Text;
 }

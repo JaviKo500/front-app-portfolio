@@ -1,6 +1,8 @@
+import { Localized } from '../i18n/languages';
+
 export interface Interest{
-    name: String;
+    name: Localized;
 }
 export interface Aptitudes{
-    name: String;
+    name: Localized;
 }
