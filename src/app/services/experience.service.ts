@@ -66,7 +66,7 @@ export class ExperienceService {
 
   private _languages: Localized [] = [
     { es: 'Español: nativo', en: 'Spanish: native' },
-    { es: 'Inglés: intermedio alto', en: 'English: upper intermediate' }
+    { es: 'Inglés: intermedio', en: 'English: intermediate' }
   ];
 
   get experiences(){
