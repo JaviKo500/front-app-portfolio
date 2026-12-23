@@ -29,7 +29,7 @@ Sitio estático en GitHub Pages (`/front-app-portfolio/`). Se llega desde el CV,
 
 - Angular 22, componentes standalone, sin backend.
 - Una sola página con anclas; las rutas antiguas redirigen a su sección.
-- Contenido en español por ahora; los textos viven en los servicios para poder añadir otro idioma.
+- Contenido en español (`/`) e inglés (`/en`), con un CV por idioma; se pueden añadir más idiomas.
 - El contacto abre el correo con `mailto:`; no hay envío de formularios en servidor.
 - Modo claro y oscuro.
 - Javier actualiza el contenido a mano: los datos van en arreglos de los servicios, no en el HTML.
