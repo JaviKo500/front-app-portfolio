@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- "JK" de JaViKo500: la K es el signo "<" de código. Se invierte si el sistema está en modo oscuro. -->
+  <style>
+    .bg { fill: #0f0f0f; }
+    .mark { fill: none; stroke: #f4f4f3; stroke-width: 9; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #f4f4f3; }
+      .mark { stroke: #0f0f0f; }
+    }
+  </style>
+  <rect class="bg" width="64" height="64" rx="12"/>
+  <path class="mark" d="M25 13V42a7.500 7.500 0 0 1-15 0V38"/>
+  <path class="mark" d="M55.500 15L40 32L55.500 49"/>
+</svg>
