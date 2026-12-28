@@ -57,6 +57,13 @@ Colores, tipografía y animaciones: `src/styles.css` (variables de `:root` y `.d
 2. Crea su archivo de textos copiando `en.ts` y regístralo en `language.service.ts`.
 3. Ejecuta `npm run build` y completa los textos que marque el compilador.
 
+## Visitas
+
+Se registran con [GoatCounter](https://www.goatcounter.com): el script está en `src/index.html` y
+`visits.service.ts` registra el cambio de idioma y lee el total que muestra el pie de página. Países, páginas y
+referencias se ven en https://javiko500.goatcounter.com. Requiere activar "Allow adding visitor counts on your
+website" en sus ajustes; si el total no se puede leer, no se muestra. Las visitas desde `localhost` no cuentan.
+
 ## Estructura
 
 - `src/app/portfolio/sections`: un componente por sección, en el orden de `portfolio.component.html`

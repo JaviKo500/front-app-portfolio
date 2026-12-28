@@ -91,7 +91,9 @@ export const es = {
     emailSubject: (name: string): string => `Contacto desde el portafolio: ${name}`
   },
   footer: {
-    rights: 'Todos los derechos reservados.'
+    rights: 'Todos los derechos reservados.',
+    visit: 'visita',
+    visits: 'visitas'
   }
 };
 

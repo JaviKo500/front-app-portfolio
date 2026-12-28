@@ -13,4 +13,7 @@
     <p class="mt-4 text-sm text-muted">
         &copy; {{ year }} {{ content.name }}. {{ text().footer.rights }}
     </p>
+    @if (visits(); as visits) {
+        <p class="mt-1 text-sm text-muted tabular-nums">{{ visits }}</p>
+    }
 </footer>

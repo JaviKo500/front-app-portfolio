@@ -87,6 +87,8 @@ export const en: Content = {
     emailSubject: name => `Contact from your portfolio: ${name}`
   },
   footer: {
-    rights: 'All rights reserved.'
+    rights: 'All rights reserved.',
+    visit: 'visit',
+    visits: 'visits'
   }
 };
